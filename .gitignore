@@ -1,0 +1,17 @@
+# Keep local inputs, executable builds and profiles outside the source snapshot.
+*
+!/.gitignore
+!/Cargo.toml
+!/Cargo.lock
+!/README.md
+!/notices/
+!/notices/*.txt
+!/src/
+!/src/*.rs
+!/src/rig/
+!/src/rig/*.rs
+!/crates/
+!/crates/map-reader/
+!/crates/map-reader/Cargo.toml
+!/crates/map-reader/src/
+!/crates/map-reader/src/*.rs

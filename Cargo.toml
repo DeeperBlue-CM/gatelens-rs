@@ -1,0 +1,17 @@
+[package]
+name = "gatelens-rs"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+gw1-dat-inspector = { path = "crates/map-reader" }
+eframe = { version = "=0.31.1", default-features = false, features = ["glow", "default_fonts"] }
+egui_glow = "=0.31.1"
+glow = "=0.16.0"
+serde_json = "=1.0.151"
+sha2 = "=0.10.9"
+image = { version = "=0.25.10", default-features = false, features = ["png"] }
+
+[workspace]
+members = ["crates/map-reader"]
